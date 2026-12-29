@@ -1,18 +1,135 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "events": [
-  {"id": "soitail", "kind": "옷", "big": "30%", "title": "소이테일 연말 신년 세일", "desc": "퍼 안감 무스탕, 연말 원피스에 쓰는 쿠폰팩", "start": "2026-12-28", "end": "2027-01-04", "link": "https://applink.a-bly.com/az732ha"},
-  {"id": "nearwear", "kind": "옷", "big": "30%", "title": "니어웨어 연말룩", "desc": "니트랑 퍼 자켓 세일에 쿠폰팩까지", "start": "2026-12-28", "end": "2027-01-04", "link": "https://applink.a-bly.com/s3cs16w"},
-  {"id": "lovme", "kind": "옷", "big": "30%", "title": "럽미 연말룩", "desc": "55부터 120까지, 사이즈 많은 곳이에요", "start": "2026-12-28", "end": "2027-01-04", "link": "https://applink.a-bly.com/j7ttg4p"},
-  {"id": "fashionawards", "kind": "옷", "big": "30%", "title": "에이블리 패션 어워즈", "desc": "도착보장 상품 쿠폰, 매일 밤 12시 선착순이에요", "start": "2026-12-23", "end": "2026-12-31", "link": "https://applink.a-bly.com/b6iwslm"},
-  {"id": "mydeep", "kind": "옷", "big": "25%", "title": "마이딥블루메모리즈", "desc": "올해 마지막 쿠폰", "start": "2026-12-27", "end": "2026-12-31", "link": "https://applink.a-bly.com/w8aa9v3"},
-  {"id": "anac", "kind": "옷", "big": "20%", "title": "어나더아카이브 연말결산", "desc": "3만원 이상 사면 쓸 수 있는 쿠폰", "start": "2026-12-25", "end": "2026-12-31", "link": "https://applink.a-bly.com/2fllr8a"},
-  {"id": "mallawards", "kind": "옷", "big": "20%", "title": "에이블리 쇼핑몰 어워즈", "desc": "10만원 이상 20%, 6만원 이상 15%", "start": "2026-12-23", "end": "2026-12-31", "link": "https://applink.a-bly.com/syndhca"},
-  {"id": "8seconds", "kind": "옷", "big": "세일", "title": "에잇세컨즈 슈퍼세일", "desc": "전 상품에 쓰는 쿠폰이 있어요", "start": "2026-12-24", "end": "2027-01-06", "link": "https://applink.a-bly.com/465w2or"},
-  {"id": "ugg", "kind": "신발", "big": "20%", "title": "어그 컬렉션", "desc": "10만원 이상 사면 쓸 수 있는 쿠폰", "start": "2026-12-24", "end": "2027-01-31", "link": "https://applink.a-bly.com/0w9b600"},
-  {"id": "stscott", "kind": "주얼리", "big": "20%", "title": "세인트스코트 주얼리", "desc": "올해 많이 팔린 주얼리 쿠폰", "start": "2026-12-25", "end": "2026-12-31", "link": "https://applink.a-bly.com/r61vha8"},
-  {"id": "toocool", "kind": "화장품", "big": "71%", "title": "투쿨포스쿨 연말결산", "desc": "최대 할인율이에요. 상품마다 달라요", "start": "2026-12-23", "end": "2026-12-31", "link": "https://applink.a-bly.com/yfb00tx"},
-  {"id": "romand", "kind": "화장품", "big": "세일", "title": "롬앤 연말 세일", "desc": "올해 인기 많았던 색조 모음", "start": "2026-12-23", "end": "2026-12-31", "link": "https://applink.a-bly.com/02tmn3d"},
-  {"id": "beautyawards", "kind": "화장품", "big": "모음", "title": "에이블리 뷰티 어워즈", "desc": "올해 많이 팔린 화장품", "start": "2026-12-23", "end": "2026-12-31", "link": "https://applink.a-bly.com/spj2dlq"}
+  {
+   "id": "soitail",
+   "kind": "옷",
+   "big": "30%",
+   "title": "소이테일 연말 신년 세일",
+   "desc": "퍼 안감 무스탕, 연말 원피스에 쓰는 쿠폰팩",
+   "start": "2026-12-28",
+   "end": "2027-01-04",
+   "link": "https://applink.a-bly.com/az732ha"
+  },
+  {
+   "id": "nearwear",
+   "kind": "옷",
+   "big": "30%",
+   "title": "니어웨어 연말룩",
+   "desc": "니트랑 퍼 자켓 세일에 쿠폰팩까지",
+   "start": "2026-12-28",
+   "end": "2027-01-04",
+   "link": "https://applink.a-bly.com/s3cs16w"
+  },
+  {
+   "id": "lovme",
+   "kind": "옷",
+   "big": "30%",
+   "title": "럽미 연말룩",
+   "desc": "55부터 120까지, 사이즈 많은 곳이에요",
+   "start": "2026-12-28",
+   "end": "2027-01-04",
+   "link": "https://applink.a-bly.com/j7ttg4p"
+  },
+  {
+   "id": "fashionawards",
+   "kind": "옷",
+   "big": "30%",
+   "title": "에이블리 패션 어워즈",
+   "desc": "도착보장 상품 쿠폰, 매일 밤 12시 선착순이에요",
+   "start": "2026-12-23",
+   "end": "2026-12-31",
+   "link": "https://applink.a-bly.com/b6iwslm"
+  },
+  {
+   "id": "mydeep",
+   "kind": "옷",
+   "big": "25%",
+   "title": "마이딥블루메모리즈",
+   "desc": "올해 마지막 쿠폰",
+   "start": "2026-12-27",
+   "end": "2026-12-31",
+   "link": "https://applink.a-bly.com/w8aa9v3"
+  },
+  {
+   "id": "anac",
+   "kind": "옷",
+   "big": "20%",
+   "title": "어나더아카이브 연말결산",
+   "desc": "3만원 이상 사면 쓸 수 있는 쿠폰",
+   "start": "2026-12-25",
+   "end": "2026-12-31",
+   "link": "https://applink.a-bly.com/2fllr8a"
+  },
+  {
+   "id": "mallawards",
+   "kind": "옷",
+   "big": "20%",
+   "title": "에이블리 쇼핑몰 어워즈",
+   "desc": "10만원 이상 20%, 6만원 이상 15%",
+   "start": "2026-12-23",
+   "end": "2026-12-31",
+   "link": "https://applink.a-bly.com/syndhca"
+  },
+  {
+   "id": "8seconds",
+   "kind": "옷",
+   "big": "세일",
+   "title": "에잇세컨즈 슈퍼세일",
+   "desc": "전 상품에 쓰는 쿠폰이 있어요",
+   "start": "2026-12-24",
+   "end": "2027-01-06",
+   "link": "https://applink.a-bly.com/465w2or"
+  },
+  {
+   "id": "ugg",
+   "kind": "신발",
+   "big": "20%",
+   "title": "어그 컬렉션",
+   "desc": "10만원 이상 사면 쓸 수 있는 쿠폰",
+   "start": "2026-12-24",
+   "end": "2027-01-31",
+   "link": "https://applink.a-bly.com/0w9b600"
+  },
+  {
+   "id": "stscott",
+   "kind": "주얼리",
+   "big": "20%",
+   "title": "세인트스코트 주얼리",
+   "desc": "올해 많이 팔린 주얼리 쿠폰",
+   "start": "2026-12-25",
+   "end": "2026-12-31",
+   "link": "https://applink.a-bly.com/r61vha8"
+  },
+  {
+   "id": "toocool",
+   "kind": "화장품",
+   "big": "71%",
+   "title": "투쿨포스쿨 연말결산",
+   "desc": "최대 할인율이에요. 상품마다 달라요",
+   "start": "2026-12-23",
+   "end": "2026-12-31",
+   "link": "https://applink.a-bly.com/yfb00tx"
+  },
+  {
+   "id": "romand",
+   "kind": "화장품",
+   "big": "세일",
+   "title": "롬앤 연말 세일",
+   "desc": "올해 인기 많았던 색조 모음",
+   "start": "2026-12-23",
+   "end": "2026-12-31",
+   "link": "https://applink.a-bly.com/02tmn3d"
+  },
+  {
+   "id": "beautyawards",
+   "kind": "화장품",
+   "big": "모음",
+   "title": "에이블리 뷰티 어워즈",
+   "desc": "올해 많이 팔린 화장품",
+   "start": "2026-12-23",
+   "end": "2026-12-31",
+   "link": "https://applink.a-bly.com/spj2dlq"
+  }
  ]
 }
