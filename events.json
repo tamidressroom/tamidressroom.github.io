@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "events": [
   {
    "id": "soitail",
@@ -100,6 +100,16 @@
    "start": "2026-12-25",
    "end": "2026-12-31",
    "link": "https://applink.a-bly.com/r61vha8"
+  },
+  {
+   "id": "espoir",
+   "kind": "화장품",
+   "big": "50%",
+   "title": "에스쁘아 새해 특가",
+   "desc": "에이블리 단독 새해 특가예요. 상품마다 할인율이 달라요",
+   "start": "2026-12-31",
+   "end": "2027-01-10",
+   "link": "https://applink.a-bly.com/impsvup"
   },
   {
    "id": "toocool",
