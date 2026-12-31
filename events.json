@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "events": [
+  {
+   "id": "byyourly",
+   "kind": "옷",
+   "big": "30%",
+   "title": "바이유어리 새해 약속룩",
+   "desc": "새해 신상에 쓰는 쿠폰이에요",
+   "start": "2027-01-01",
+   "end": "2027-01-08",
+   "link": "https://applink.a-bly.com/yv3ctvz"
+  },
+  {
+   "id": "twee",
+   "kind": "옷",
+   "big": "30%",
+   "title": "트위 새해 첫 세일",
+   "desc": "새해 특가 상품에 쿠폰까지 있어요",
+   "start": "2027-01-01",
+   "end": "2027-01-06",
+   "link": "https://applink.a-bly.com/xocc0rp"
+  },
+  {
+   "id": "kims",
+   "kind": "옷",
+   "big": "30%",
+   "title": "Kims 8천원 특가",
+   "desc": "8천원 특가에 쿠폰도 같이 나와요",
+   "start": "2027-01-01",
+   "end": "2027-01-06",
+   "link": "https://applink.a-bly.com/sm6o1rp"
+  },
   {
    "id": "soitail",
    "kind": "옷",
@@ -32,44 +62,34 @@
    "link": "https://applink.a-bly.com/j7ttg4p"
   },
   {
-   "id": "fashionawards",
+   "id": "luckynewyear",
    "kind": "옷",
-   "big": "30%",
-   "title": "에이블리 패션 어워즈",
-   "desc": "도착보장 상품 쿠폰, 매일 밤 12시 선착순이에요",
-   "start": "2026-12-23",
-   "end": "2026-12-31",
-   "link": "https://applink.a-bly.com/b6iwslm"
+   "big": "27%",
+   "title": "행운의 신년 쇼핑",
+   "desc": "트렌드패션 전 상품 쿠폰, 선착순 2,027명이에요",
+   "start": "2027-01-01",
+   "end": "2027-01-10",
+   "link": "https://applink.a-bly.com/newq6u2"
   },
   {
-   "id": "mydeep",
-   "kind": "옷",
-   "big": "25%",
-   "title": "마이딥블루메모리즈",
-   "desc": "올해 마지막 쿠폰",
-   "start": "2026-12-27",
-   "end": "2026-12-31",
-   "link": "https://applink.a-bly.com/w8aa9v3"
-  },
-  {
-   "id": "anac",
+   "id": "arrival",
    "kind": "옷",
    "big": "20%",
-   "title": "어나더아카이브 연말결산",
-   "desc": "3만원 이상 사면 쓸 수 있는 쿠폰",
-   "start": "2026-12-25",
-   "end": "2026-12-31",
-   "link": "https://applink.a-bly.com/2fllr8a"
+   "title": "새해에도 도착보장",
+   "desc": "도착보장 상품에 쓰는 쿠폰이에요",
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "link": "https://applink.a-bly.com/4etlskv"
   },
   {
-   "id": "mallawards",
+   "id": "winterbloom",
    "kind": "옷",
-   "big": "20%",
-   "title": "에이블리 쇼핑몰 어워즈",
-   "desc": "10만원 이상 20%, 6만원 이상 15%",
-   "start": "2026-12-23",
-   "end": "2026-12-31",
-   "link": "https://applink.a-bly.com/syndhca"
+   "big": "12%",
+   "title": "Winter in bloom",
+   "desc": "인기 마켓 모음, 조건 없이 쓰는 쿠폰이에요",
+   "start": "2027-01-01",
+   "end": "2027-01-06",
+   "link": "https://applink.a-bly.com/6oebwf0"
   },
   {
    "id": "8seconds",
@@ -92,14 +112,14 @@
    "link": "https://applink.a-bly.com/0w9b600"
   },
   {
-   "id": "stscott",
-   "kind": "주얼리",
-   "big": "20%",
-   "title": "세인트스코트 주얼리",
-   "desc": "올해 많이 팔린 주얼리 쿠폰",
-   "start": "2026-12-25",
-   "end": "2026-12-31",
-   "link": "https://applink.a-bly.com/r61vha8"
+   "id": "giverny",
+   "kind": "화장품",
+   "big": "66%",
+   "title": "지베르니 단독 특가",
+   "desc": "최대 할인율이에요. 상품마다 달라요",
+   "start": "2027-01-01",
+   "end": "2027-01-06",
+   "link": "https://applink.a-bly.com/8xzmsq0"
   },
   {
    "id": "espoir",
@@ -110,36 +130,6 @@
    "start": "2026-12-31",
    "end": "2027-01-10",
    "link": "https://applink.a-bly.com/impsvup"
-  },
-  {
-   "id": "toocool",
-   "kind": "화장품",
-   "big": "71%",
-   "title": "투쿨포스쿨 연말결산",
-   "desc": "최대 할인율이에요. 상품마다 달라요",
-   "start": "2026-12-23",
-   "end": "2026-12-31",
-   "link": "https://applink.a-bly.com/yfb00tx"
-  },
-  {
-   "id": "romand",
-   "kind": "화장품",
-   "big": "세일",
-   "title": "롬앤 연말 세일",
-   "desc": "올해 인기 많았던 색조 모음",
-   "start": "2026-12-23",
-   "end": "2026-12-31",
-   "link": "https://applink.a-bly.com/02tmn3d"
-  },
-  {
-   "id": "beautyawards",
-   "kind": "화장품",
-   "big": "모음",
-   "title": "에이블리 뷰티 어워즈",
-   "desc": "올해 많이 팔린 화장품",
-   "start": "2026-12-23",
-   "end": "2026-12-31",
-   "link": "https://applink.a-bly.com/spj2dlq"
   }
  ]
 }
